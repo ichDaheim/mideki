@@ -13,6 +13,26 @@ Jeder Eintrag nennt `output_fingerprint()` und `token_map_sha256()` der Version;
 `tests/test_versioning.py` prüft, dass der Eintrag der aktuellen Version den aktuellen
 Fingerabdruck enthält.
 
+## 1.7.0 – 2026-12-21
+
+- output_fingerprint: `2204352aeb8714ce395430baa0ada3c177e7d8c547e6eb0533fd805a4680d6db`
+- token_map_sha256: `3af12687579c50956ab35be02ab38da1b8d1f1713362266dc76c8e1729e95724`
+
+- Overrides (`de_foreign`): „IT-System“, „IT-Systeme“, „IT-Systemen“, „IT-Systems“ – „IT“ wird englisch
+  gesprochen (`ˈI tˈiː zʏstˈeːmə`, bisher `ˌiːtˈeːzʏstˈeːmə`).
+- Overrides (`de_foreign`): „IT-Vorfall“, „IT-Vorfalls“, „IT-Vorfalles“, „IT-Vorfälle“, „IT-Vorfällen“ –
+  ebenfalls mit englischem „IT“ (`ˈI tˈiː fˈoːɾfˌal`).
+- Overrides (`en`): „E-Mail“, „E-Mails“, „E-Mail-Adresse“, „E-Mail-Adressen“ – englisches „E“ mit Betonung
+  vorn (`ˈihːmɛɪl`, bisher `ˈeːmˈeɪl`). Golden-Satz „E-Mail-Adresse und Baden-Württemberg.“ aktualisiert.
+
+280 neue Overrides, 2 bestehende geändert, keine entfernt. Gefunden beim Vorlesen von Nachrichten-Feeds (tagesschau, heise) mit kokoro_RSI, Auswahl durch Anhören.
+
+- Neu (`en`): „amds“, „animal“, „anthropic“, „awards“, „boost“, „circulation“, „construction“, „direction“, „dots“, „dreame“, „dune“, „dyson“, „electronics“, „fable“, „facebook“, „gmail“, „home“, „hoover“, „ireland“, „limited“, „messengers“, „mini“, „muse“, „national“, „of“, „one“, „openai“, „overturning“, „parteichefs“, „pichai“, „podigee“, „sessions“, „set“, „spaceballs“, „steam“, „systems“, „teamaufstellung“, „the“, „trading“, „trailer“, „university“, „youtube“, „youtube-video“.
+- Neu (`de_foreign`): „amazon“, „android“, „april“, „basis“, „browser“, „buttons“, „cent“, „compute“, „dollar“, „firmware“, „hardware“, „instagram“, „institut“, „leds“, „plant“, „programme“, „reform“, „release“, „remake“, „security“, „service“, „smart“, „software“, „studio“, „switch“, „web“, „windows“.
+- Neu (`de_native`): „afd-regierung“, „anhand“, „ansonsten“, „anthropics“, „attacken“, „aufgrund“, „baric“, „behördenangaben“, „beispiellose“, „bestenliste“, „bewertet“, „bildqualität“, „bislang“, „blutkonserven“, „bluttransfusionen“, „bojan“, „branche“, „bundesrat“, „bundesregierung“, „carsten“, „colic“, „daher“, „damals“, „danach“, „darmstadts“, „darstellen“, „darstellung“, „demnach“, „derzeit“, „designobjekten“, „doppelspitze“, „druckwellen“, „echtzeit“, „energiesparmodus“, „enorm“, „erfolgreich“, „erfolgreiche“, „erklärte“, „ermöglicht“, „experten“, „externe“, „externer“, „externes“, „extremfälle“, „februar“, „fernmeldegeheimnisses“, „finanzdienstleistern“, „folgeexplosionen“, „galerien“, „gegensatz“, „gegenstimmen“, „gehört“, „gelsenkirchens“, „generell“, „geworden“, „googles“, „grandiosen“, „größten“, „guttun“, „hardware-migrationen“, „hauptstadt“, „heiseshow“, „herstellerangaben“, „herstellers“, „hintergrund“, „hubertus“, „hygieneprodukte“, „höchsten“, „hört“, „industriegebiets“, „infrastruktur“, „intelligenz“, „ip-adressen“, „jedoch“, „kabel“, „kamen“, „katastrophenschutzes“, „kommissionspräsidentin“, „kompromiss“, „konzern“, „konzerne“, „kritik“, „kundendaten“, „kunststoff“, „kurs“, „kyjiw“, „kühlungsspezialisten“, „laserblendungen“, „lädt“, „maßnahmen“, „mecklenburg-vorpommern“, „medien“, „messegeländes“, „milliarden“, „mithilfe“, „mobilgeräten“, „möglichkeiten“, „möglichst“, „nachfolge“, „nachfrage“, „nachrichten“, „nachrichtendienstrechtliche“, „nahelegen“, „nahezu“, „namens“, „nasa-satelliten“, „nenad“, „nesovic“, „notstand“, „nächste“, „nächsten“, „oberfläche“, „oberflächen“, „oberseite“, „offenbart“, „ohnehin“, „optimierungspotenzial“, „parkettboden“, „parkettböden“, „parlamentarischen“, „parteispitze“, „parteivorsitz“, „parteivorsitzende“, „personalkarussell“, „personaltableau“, „probleme“, „präsidium“, „robustem“, „rückkehr“, „sammelaktionen“, „sapic“, „satelliten“, „satelliteninternet“, „sechsten“, „seitdem“, „serbien“, „sicherheitsbehörden“, „skandalfolgen“, „sobald“, „sodass“, „sofern“, „softwareingenieure“, „solange“, „solchen“, „sonderstaatsanwaltschaft“, „spart“, „sprengstoff“, „sprengstofffabrik“, „standort“, „startklar“, „stattdessen“, „staubbeutel“, „staubbürste“, „steinmeier“, „straftaten“, „stromverbrauch“, „stromversorgung“, „studie“, „städtetagspräsident“, „stößt“, „tagesthemen“, „tagesverlauf“, „tatsachen“, „tatsächlich“, „terrorismusbekämpfungsgesetz“, „todesopfern“, „umfangreichen“, „unabhängig“, „unabhängige“, „unabhängigkeit“, „unterlagen“, „unterschied“, „unterschiedlich“, „unterschiedliche“, „ursache“, „ursprünglich“, „variante“, „verarbeitungsqualität“, „verdachtsmomente“, „verfassungsschutz“, „verleiht“, „verteidigungsindustrie“, „verwüsteten“, „vor“, „vorhanden“, „wadephul“, „weihnachtswaffenruhe“, „weshalb“, „whatsapps“, „wiederum“, „wischgesten“, „wolodymyr“, „womöglich“, „workspace“, „zubehör“, „zukunft“, „zunehmend“, „zunächst“, „zustimmen“, „zustimmung“, „zuständig“, „zusätzlich“, „zusätzliche“, „zusätzlichen“, „zuverlässig“, „zwergplaneten“, „zwiespältig“, „überblick“, „übersicht“, „übertragung“.
+- Geändert (`en`): „hollywood“ `hˈɔlivˌʊt` → `hˈɔlivʊt`.
+- Geändert (`en`): „stack“ `stˈæk` → `stˈɛk`.
+
 ## 1.6.0 – 2026-11-21
 
 - output_fingerprint: `3f5758c4ae8d0d747b0a70ecc6977c24a1aa5af8d87e9d1940846f91053947a9`

@@ -3,7 +3,7 @@
 # version and record it in CHANGELOG.md. See mideki/golden.py.
 
 # Alltagssätze
-Es war einmal eine junge Frau namens Ulrike, die in einem kleinen Dorf lebte.	ɛs vɑːɾ ˈInmˌɑːl ˌInə jˈʊŋə frˈW nˈɑməns ˈʊlrɪkə, diː ˈɪn ˌInəm klˈInən dˈɔɾf lˈeːptə.
+Es war einmal eine junge Frau namens Ulrike, die in einem kleinen Dorf lebte.	ɛs vɑːɾ ˈInmˌɑːl ˌInə jˈʊŋə frˈW nˈaːməns ˈʊlrɪkə, diː ˈɪn ˌInəm klˈInən dˈɔɾf lˈeːptə.
 Die sakrale Kirche öffnet um 14:30 Uhr.	diː zakɾˈɑːlə kˈɪɾçə ˈœfnət ˈʊm fˈiːɾʦeːn ˈuːɾ dɾˈIsɪç.
 Kannst du mir bitte sagen, wie spät es ist?	kˌanst duː mˈiːɾ bˈɪtə zˈɑːɡən, viː ʃpˈɛːt ɛs ɪst?
 Wir treffen uns morgen früh am Bahnhof.	viːɾ tɾˈɛfən ˈʊns mˈɔɾɡən frˈyː ˈam bˈɑːnhoːf.
@@ -38,7 +38,7 @@ Der Bach, das Buch, die Milch, durch.	dɛɾ bˈax, das bˈuːx, diː mˈɪlç, d
 Rauer Wind, raue See.	rˈWɜ vˈɪnt, rˈWə zˈeː.
 Der Bäcker backt Brötchen.	dɛɾ bˈɛkɜ bˈakt bɾˈøːtçən.
 Wurm, kurz, Sturm, Burg.	vˈʊɐm, kˈʊɐʦ, ʃtˈʊɐm, bˈʊɐk.
-Er hört Musik und liest Zeitung.	ɛɾ hˈœɾt muːzˈiːk ˈʊnt lˈiːst ʦˈItˌʊŋ.
+Er hört Musik und liest Zeitung.	ɛɾ hˈøːɐt muːzˈiːk ˈʊnt lˈiːst ʦˈItˌʊŋ.
 
 # Komposita
 Donaudampfschifffahrtsgesellschaft	dˌoːnWdˌamꭧʃɪfˌɑːɾʦɡeːzˈɛlʃaft
@@ -78,7 +78,7 @@ Das war 2001.	das vɑːɾ ʦvˈItWzˌɛndIn.
 Der Vertrag stammt aus dem Jahr 1100.	dɛɾ fɛɾtɾˈɑːk ʃtˈamt ˈWs deːm jˈɑːɾ ˈɛlfhʊndɜt.
 
 # Datum
-Am 3.10.2026 kostete das 12,50 € (inkl. Versand) – oder?	ˈam dɾˈɪtən ɔktˈoːbɜ ʦvˈItWzˌɛndzɛksˌʊntʦvanʦˌɪç kˈɔstətə das ʦvˈœlf ˈʋroː ˈʊnt fˈʏnfʦɪç sˈɛnt ( ɪnkluːzˈiːvə fɛɾzˈant) ˈoːdɜ?
+Am 3.10.2026 kostete das 12,50 € (inkl. Versand) – oder?	ˈam dɾˈɪtən ɔktˈoːbɜ ʦvˈItWzˌɛndzɛksˌʊntʦvanʦˌɪç kˈɔstətə das ʦvˈœlf ˈʋroː ˈʊnt fˈʏnfʦɪç ʦˈɛnt ( ɪnkluːzˈiːvə fɛɾzˈant) ˈoːdɜ?
 Der Termin ist am 24.12.2025.	dɛɾ tɛɾmˈiːn ɪst ˈam fˈiːrʊntʦvˌanʦɪçstən deːʦˈɛmbɜ ʦvˈItWzˌɛntfʏnfˌʊntʦvanʦˌɪç.
 Vom 1.1.2024 bis zum 31.12.2024.	fˈɔm ˈeːɾstən jˈanuːˌɑːɾ ʦvˈItWzˌɛndviːrˌʊntʦvanʦˌɪç bˈɪs ʦˈʊm ˈInˌʊndɾˌIsɪçstən deːʦˈɛmbɜ ʦvˈItWzˌɛndviːrˌʊntʦvanʦˌɪç.
 Vom 1. bis zum 3. Mai.	fˈɔm ˈeːɾstən bˈɪs ʦˈʊm dɾˈɪtən mˈI.
@@ -94,9 +94,9 @@ Es ist 23:59 Uhr.	ɛs ɪst dɾˈIʊntʦvˌanʦɪç ˈuːɾ nˈʋnʊntfˌʏnfʦɪ
 
 # Währung
 Das kostet 5 €.	das kˈɔstət fˈʏnf ˈʋroː.
-Das kostet € 19,99.	das kˈɔstət nˈʋnʦeːn ˈʋroː ˈʊnt nˈʋnʊndnˌʋnʦɪç sˈɛnt
-Er zahlte $ 100.	ɛɾ ʦˈɑːltə ˈInhˌʊndɜt dɔlˈɑːɾ
-Das Ticket kostet 2,50 €.	das tˈɪkət kˈɔstət ʦvˈI ˈʋroː ˈʊnt fˈʏnfʦɪç sˈɛnt.
+Das kostet € 19,99.	das kˈɔstət nˈʋnʦeːn ˈʋroː ˈʊnt nˈʋnʊndnˌʋnʦɪç ʦˈɛnt
+Er zahlte $ 100.	ɛɾ ʦˈɑːltə ˈInhˌʊndɜt dˈɔlaɾ
+Das Ticket kostet 2,50 €.	das tˈɪkət kˈɔstət ʦvˈI ˈʋroː ˈʊnt fˈʏnfʦɪç ʦˈɛnt.
 Die Miete beträgt 1.200 € im Monat.	diː mˈiːtə bətɾˈɛːkt ˈIntˌWzəntʦvˌIhʊndɜt ˈʋroː ˈɪm mˈoːnɑːt.
 Ein Pfund kostet £ 3.	ˈIn ꭧˈʊnt kˈɔstət dɾˈI ꭧˈʊnt
 
@@ -120,9 +120,9 @@ Preis inkl. Steuer, exkl. Versand.	pɾˈIs ɪnkluːzˈiːvə ʃtˈʋɜ, ˌɛkskl
 In der Regel, i. d. R. also.	ˈɪn dɛɾ rˈeːɡəl, ˈɪn dɛɾ rˈeːɡəl ˈalzoː.
 
 # software und hardware
-Die Steuerungssoftware wurde aktualisiert.	diː ʃtˈʋərˌʊŋs sˈɒftweə vˌʊɐdə ˌaktuːˌɑliːzˈiːɾt.
-Neue Grafikhardware ist teuer.	nˈʋə ɡɾˈɑfɪk hˈɑːdweə ɪst tˈʋɜ.
-Software und Hardware.	sˈɒftweə ˈʊnt hˈɑːdweə.
+Die Steuerungssoftware wurde aktualisiert.	diː ʃtˈʋərˌʊŋs sˈɔftvˌɛːɐ vˌʊɐdə ˌaktuːˌɑliːzˈiːɾt.
+Neue Grafikhardware ist teuer.	nˈʋə ɡɾˈɑfɪk hˈɑːdvˌɛːɐ ɪst tˈʋɜ.
+Software und Hardware.	sˈɔftvˌɛːɐ ˈʊnt hˈɑːdvˌɛːɐ.
 Eine Softwarelösung für alle.	ˌInə sˈɔftvɛːɐlˌøːzʊŋ fˈyːɾ ˈalə.
 
 # Overrides: Marken und Tech
@@ -137,7 +137,7 @@ Die API liefert JSON über HTTPS.	diː eːpiːˈI lˈiːfɜt ʤˈeːsən ˈyːb�
 Das Feedback zum Backend war gut.	das fˈiːtbˌæk ʦˈʊm bˈækˌɛnt vɑːɾ ɡˈuːt.
 Mein Smartphone von Apple.	mˈIn smˈaɾtfoːn fˈɔn ˈɛpəl.
 Ich schaue Disney+ und Prime Video.	ɪç ʃˈWə dˈɪzni plˈʌs ˈʊnt pɾˈIm vˈɪdɪoː.
-Er trägt eine Jacke von The North Face.	ɛɾ tɾˈɛːkt ˌInə jˈakə fˈɔn ðə nˈɔːθ fˈeːs.
+Er trägt eine Jacke von The North Face.	ɛɾ tɾˈɛːkt ˌInə jˈakə fˈɔn də nˈɔːθ fˈeːs.
 Das Team macht Design Thinking.	das tˈiːm mˈaxt dɪzˈIn θˈɪŋkɪŋ.
 Der Shutdown kam nach dem Update.	dɛɾ ʃˈʌtdˌWn kˌɑːm nˈɑːx deːm ˈʌpdeːt.
 Ein Thread über Fine-Tuning.	ˈIn θrˈɛt ˈyːbɜ fˈIn tˈuːnɪŋ.
@@ -175,5 +175,5 @@ Ja, nein; vielleicht: doch.	jˈɑː, nˈIn; fɪlˈIçt: dˈɔx.
 Er sagte – ohne Zögern – ja.	ɛɾ zˈɑːɡtə ˈoːnə ʦˈøːɡɜn jˈɑː.
 Warte... was?	vˈaɾtə... vˈas?
 (In Klammern) steht das hier.	( ˈɪn klˈamɜn) ʃtˈeːt das hˈiːɾ.
-E-Mail-Adresse und Baden-Württemberg.	ˈeːmˈeɪladɾˈɛsə ˈʊnt bˈɑːdənvˈʏɾtəmbˌɛɾk.
+E-Mail-Adresse und Baden-Württemberg.	ˈihːmɛɪladɾˌɛsə ˈʊnt bˈɑːdənvˈʏɾtəmbˌɛɾk.
 DAS IST GROSS GESCHRIEBEN.	das ɪst ɡɾˈɔs ɡəʃrˈiːbən.
